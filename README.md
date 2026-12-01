@@ -7,3 +7,7 @@ It is adjusted to work in void linux, but maybe it will work good in other distr
 
 Here is a quite speed-up demo :)
 ![Demo](demo.gif)
+
+
+Here is the result in the backup mount:
+https://github.com/DeuxEx/linuxbackup/blob/main/2026_12_01_1247_641151539.png
