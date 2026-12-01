@@ -1,4 +1,6 @@
-How I did this terminal recording:
+How I did the terminal recording:
+
+agg wasnt in the xbps repo so i got it from github.
 
 curl -sLo agg https://github.com/asciinema/agg/releases/latest/download/agg-x86_64-unknown-linux-gnu
 chmod +x agg
