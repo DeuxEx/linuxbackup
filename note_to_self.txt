@@ -1,0 +1,9 @@
+How I did this terminal recording:
+
+curl -sLo agg https://github.com/asciinema/agg/releases/latest/download/agg-x86_64-unknown-linux-gnu
+chmod +x agg
+sudo mv agg /usr/local/bin/agg
+
+agg --speed 3 --theme dracula --font-size 16 backup-demo.cast demo1.gif
+
+agg --speed 18.5 --idle-time-limit 0.5 --theme dracula --font-size 16 backup-demo.cast demo2.gif
