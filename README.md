@@ -1,3 +1,5 @@
 This script performs a full-system backup to a USB drive, excluding specified directories. It includes functions for environment checks, package export, size estimation, and progress display.
 
+It is adjusted to work in void linux, but maybe it will work good in other distros aswell.
+
 ![Demo](demo.gif)
