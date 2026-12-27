@@ -6,7 +6,7 @@ It is adjusted to work in void linux, but maybe it will work good in other distr
 
 
 Here is a quite speed-up demo :)
-![Demo](demo.gif)
+![Demo](demo2.gif)
 
 This is how I have setup my partitions and drives:
 ![Partitions](2026_12_01_1248_637026134.png)
